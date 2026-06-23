@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: esg-portfolio-optimization
+Version: 0.1.0
+Summary: ESG-aware Pareto portfolio optimization with robust replication experiments.
+Requires-Python: >=3.10
+Requires-Dist: numpy>=1.24
+Requires-Dist: pandas>=2.0
+Requires-Dist: scipy>=1.10
+Requires-Dist: matplotlib>=3.7
+Requires-Dist: plotly>=5.18
+Requires-Dist: yfinance>=0.2

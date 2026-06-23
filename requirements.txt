@@ -1,0 +1,10 @@
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+matplotlib>=3.7
+plotly>=5.18
+yfinance>=0.2
+pytest>=7.0
+
+# Optional in Colab GPU runtimes. Choose the wheel matching the CUDA runtime:
+# cupy-cuda12x>=13.0

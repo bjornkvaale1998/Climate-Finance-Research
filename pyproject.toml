@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "esg-portfolio-optimization"
+version = "0.1.0"
+description = "ESG-aware Pareto portfolio optimization with robust replication experiments."
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "pandas>=2.0",
+  "scipy>=1.10",
+  "matplotlib>=3.7",
+  "plotly>=5.18",
+  "yfinance>=0.2",
+  "pandas>=2.3.0",
+  "pyarrow>=21.0.0",
+  "ib-insync>=0.9.86"
+]
+[tool.poetry]
+package-mode = false
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
