@@ -11,3 +11,5 @@ __pycache__/
 .env.*
 *.tmp
 ~$*
+
+ESG Portfolio Optimization with a Pareto Optimized Evolutionary Algorithm and a Single Objective Penalty.docx
